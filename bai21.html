@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Đếm ký tự</title>
+</head>
+<body>
+
+    <h3>Nhập nội dung:</h3>
+    <textarea id="NoiDung" onkeyup="demKyTu()" rows="5" cols="40"></textarea>
+    <br><br>
+
+    Số ký tự:
+    <input type="text" id="SoKyTu" readonly />
+
+    <script>
+        function demKyTu(){
+            let text = document.getElementById("NoiDung").value;
+            let length = text.length;
+
+            // Hiển thị số ký tự
+            document.getElementById("SoKyTu").value = length;
+
+            // Kiểm tra vượt quá 200 ký tự
+            if(length > 200){
+                alert("Bạn đã gõ quá số ký tự cho phép!");
+            }
+        }
+    </script>
+
+</body>
+</html>

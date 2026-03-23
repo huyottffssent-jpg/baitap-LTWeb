@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Thông báo thanh trạng thái</title>
+</head>
+<body>
+
+    Họ tên:
+    <input type="text" name="HoTen" 
+           onmouseover="hienThongBao('Bạn đang di chuyển chuột vào ô Họ tên')" />
+    <br><br>
+
+    Giới tính:
+    <input type="radio" name="GioiTinh" value="Nam"
+           onmouseover="hienThongBao('Bạn đang di chuyển chuột vào chọn Nam')" />Nam
+
+    <input type="radio" name="GioiTinh" value="Nữ"
+           onmouseover="hienThongBao('Bạn đang di chuyển chuột vào chọn Nữ')" />Nữ
+    <br><br>
+
+    <input type="button" value="Gửi"
+           onmouseover="hienThongBao('Bạn đang di chuyển chuột vào nút Gửi')" />
+
+    <script>
+        function hienThongBao(msg){
+            window.status = msg;
+        }
+    </script>
+
+</body>
+</html>

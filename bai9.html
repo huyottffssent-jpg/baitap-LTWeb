@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+var D = new Date();
+var NamSinh, NamHienTai;
+
+NamHienTai = D.getFullYear();
+
+do {
+    NamSinh = parseInt(prompt("Bạn sinh năm bao nhiêu: ",""));
+} while (isNaN(NamSinh) || NamSinh > NamHienTai);
+
+alert("Tuổi của bạn bây giờ là: " + (NamHienTai - NamSinh));
+</script>
+</body>
+</html>

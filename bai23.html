@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tính thành tiền</title>
+</head>
+<body>
+
+    Số lượng:
+    <input type="text" id="SoLuong" />
+    <br><br>
+
+    Đơn giá:
+    <input type="text" id="DonGia" onkeyup="tinhTien()" />
+    <br><br>
+
+    Thành tiền:
+    <input type="text" id="ThanhTien" readonly />
+
+    <script>
+        function tinhTien(){
+            let soLuong = document.getElementById("SoLuong").value;
+            let donGia = document.getElementById("DonGia").value;
+
+            // Chuyển sang số
+            soLuong = parseFloat(soLuong) || 0;
+            donGia = parseFloat(donGia) || 0;
+
+            let thanhTien = soLuong * donGia;
+
+            document.getElementById("ThanhTien").value = thanhTien;
+        }
+    </script>
+
+</body>
+</html>

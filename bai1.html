@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ví dụ thay đổi nội dung</title>
+</head>
+
+<body>
+
+<div>
+    <h1 id="title">Hello</h1>
+</div>
+
+<button onclick="thayDoi()">Thay đổi</button>
+
+<script>
+function thayDoi(){
+    let text = prompt("Nhập nội dung mới:");
+    let cach = prompt("Chọn cách:\n1. innerText\n2. innerHTML\n3. outerText\n4. outerHTML");
+
+    let h1 = document.getElementById("title");
+
+    if(cach == "1"){
+        h1.innerText = text;
+    }
+    else if(cach == "2"){
+        h1.innerHTML = text;
+    }
+    else if(cach == "3"){
+        h1.outerText = text;
+    }
+    else if(cach == "4"){
+        h1.outerHTML = "<h1>" + text + "</h1>";
+    }
+}
+</script>
+
+</body>
+</html>

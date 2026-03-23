@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="text" id="SoHang1"> +
+<input type="text" id="SoHang2"> =
+<input type="text" id="KetQua">
+
+<br><br>
+
+<button onclick="tinhTong()">Tính tổng</button>
+
+<script>
+function tinhTong() {
+    let a = parseFloat(document.getElementById("SoHang1").value);
+    let b = parseFloat(document.getElementById("SoHang2").value);
+
+    document.getElementById("KetQua").value = a + b;
+}
+</script>
+
+</body>
+</html>

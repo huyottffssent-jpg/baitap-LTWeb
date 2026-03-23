@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thay đổi thuộc tính của trang Web</title>
+    
+    <script language="JavaScript">
+        function CapNhat() {
+           
+            var tieuDeMoi = document.getElementsByName("TieuDe")[0].value;
+            var mauNenMoi = document.getElementsByName("MauNen")[0].value;
+            var mauChuMoi = document.getElementsByName("MauChu")[0].value;
+            var trangThaiMoi = document.getElementsByName("TrangThai")[0].value;
+
+            document.title = tieuDeMoi; 
+            
+            document.body.style.backgroundColor = mauNenMoi; 
+            
+            document.body.style.color = mauChuMoi; 
+            
+            window.status = trangThaiMoi;
+            console.log("Trạng thái mới: " + trangThaiMoi);
+        }
+    </script>
+</head>
+
+<body>
+    <h2>Nhập vào các giá trị và nhấn nút Thay đổi</h2>
+    
+    Tiêu đề: <input type="text" name="TieuDe" value="Tiêu đề mới"> <br><br>
+    Màu nền: <input type="text" name="MauNen" value="lightblue"> <br><br>
+    Màu chữ: <input type="text" name="MauChu" value="red"> <br><br>
+    Trạng thái: <input type="text" name="TrangThai" value="Đang tải..."> <br><br>
+    
+    <input type="button" name="ThayDoi" value="Thay đổi" onClick="CapNhat();">
+</body>
+</html>
